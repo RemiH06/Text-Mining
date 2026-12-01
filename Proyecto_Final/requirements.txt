@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+torch
+transformers
+datasets
+accelerate
+evaluate
+sacrebleu
+rouge-score
+absl-py
+ipywidgets
+ipykernel
